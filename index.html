@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bella Cucina — Authentic Italian dining in downtown Portland. Fresh pasta, wood-fired dishes, and warm hospitality since 1998.">
+  <title>Bella Cucina | Authentic Italian Restaurant — Portland, OR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">Bella Cucina</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#about" class="nav-link">Our Story</a></li>
+        <li><a href="#reservations" class="nav-link">Reservations</a></li>
+        <li><a href="#location" class="nav-link">Find Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tagline">Est. 1998 &mdash; Portland, Oregon</p>
+      <h1 class="hero-title">Bella Cucina</h1>
+      <p class="hero-subtitle">Authentic Italian cuisine crafted with love, tradition, and the freshest local ingredients</p>
+      <div class="hero-cta">
+        <a href="#reservations" class="btn btn-primary">Reserve a Table</a>
+        <a href="#menu" class="btn btn-outline">View Menu</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section class="section menu-section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Il Nostro Menu</p>
+        <h2 class="section-title">A Taste of Italy</h2>
+        <p class="section-desc">Every dish tells a story — from Nonna's kitchen to your table. Our menu changes with the seasons, honoring the Italian tradition of cooking with what the land provides.</p>
+      </div>
+
+      <!-- Menu Category Tabs -->
+      <div class="menu-tabs">
+        <button class="menu-tab active" data-category="antipasti">Antipasti</button>
+        <button class="menu-tab" data-category="primi">Primi</button>
+        <button class="menu-tab" data-category="secondi">Secondi</button>
+        <button class="menu-tab" data-category="dolci">Dolci</button>
+      </div>
+
+      <!-- Antipasti -->
+      <div class="menu-category active" id="cat-antipasti">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-item-img" style="background-image: url('https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?w=400&h=300&fit=crop')"></div>
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Bruschetta al Pomodoro</h3>
+                <span class="menu-price">$14</span>
+              </div>
+              <p>Grilled sourdough topped with heirloom tomatoes, fresh basil, garlic, and aged balsamic from Modena</p>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-img" style="background-image: url('https://images.unsplash.com/photo-1626200419199-391ae4be7a41?w=400&h=300&fit=crop')"></div>
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Carpaccio di Manzo</h3>
+                <span class="menu-price">$18</span>
+              </div>
+              <p>Thinly sliced beef tenderloin with arugula, shaved Parmigiano-Reggiano, capers, and truffle oil</p>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-img" style="background-image: url('https://images.unsplash.com/photo-1608897013039-887f21d8c804?w=400&h=300&fit=crop')"></div>
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Burrata e Prosciutto</h3>
+                <span class="menu-price">$19</span>
+              </div>
+              <p>Creamy burrata with San Daniele prosciutto, roasted figs, honey, and toasted pistachios</p>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-img" style="background-image: url('https://images.unsplash.com/photo-1559847844-5315695dadae?w=400&h=300&fit=crop')"></div>
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Calamari Fritti</h3>
+                <span class="menu-price">$16</span>
+              </div>
+              <p>Crispy fried calamari with lemon aioli and spicy marinara, served with fresh lemon wedges</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Primi -->
+      <div class="menu-category" id="cat-primi">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-item-img" style="background-image: url('https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=400&h=300&fit=crop')"></div>
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Tagliatelle al Ragu</h3>
+                <span class="menu-price">$24</span>
+              </div>
+              <p>Hand-cut egg pasta with our slow-simmered Bolognese sauce, finished with Parmigiano and fresh herbs</p>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-img" style="background-image: url('https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400&h=300&fit=crop')"></div>
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Risotto ai Funghi Porcini</h3>
+                <span class="menu-price">$26</span>
+              </div>
+              <p>Carnaroli rice slowly cooked with wild porcini mushrooms, white wine, and aged Parmigiano cream</p>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-img" style="background-image: url('https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=400&h=300&fit=crop')"></div>
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Cacio e Pepe</h3>
+                <span class="menu-price">$22</span>
+              </div>
+              <p>Tonnarelli pasta tossed in a silky emulsion of Pecorino Romano and freshly cracked Tellicherry pepper</p>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-img" style="background-image: url('https://images.unsplash.com/photo-1587249672791-e2e5ad00e75c?w=400&h=300&fit=crop')"></div>
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Gnocchi alla Sorrentina</h3>
+                <span class="menu-price">$23</span>
+              </div>
+              <p>Pillowy potato gnocchi baked with San Marzano tomato sauce, fresh mozzarella, and basil</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Secondi -->
+      <div class="menu-category" id="cat-secondi">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-item-img" style="background-image: url('https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=300&fit=crop')"></div>
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Osso Buco alla Milanese</h3>
+                <span class="menu-price">$38</span>
+              </div>
+              <p>Braised veal shank with saffron risotto, gremolata, and roasted root vegetables</p>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-img" style="background-image: url('https://images.unsplash.com/photo-1544025162-d76694265947?w=400&h=300&fit=crop')"></div>
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Branzino al Forno</h3>
+                <span class="menu-price">$34</span>
+              </div>
+              <p>Whole roasted Mediterranean sea bass with Ligurian olives, cherry tomatoes, capers, and crispy potatoes</p>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-img" style="background-image: url('https://images.unsplash.com/photo-1558030006-450675393462?w=400&h=300&fit=crop')"></div>
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Pollo alla Parmigiana</h3>
+                <span class="menu-price">$28</span>
+              </div>
+              <p>Free-range chicken breast, breaded and pan-fried, layered with marinara and melted mozzarella</p>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-img" style="background-image: url('https://images.unsplash.com/photo-1432139509613-5c4255a1d197?w=400&h=300&fit=crop')"></div>
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Bistecca alla Fiorentina</h3>
+                <span class="menu-price">$52</span>
+              </div>
+              <p>40oz bone-in Porterhouse grilled over oak, served rare with rosemary roasted potatoes and broccolini</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dolci -->
+      <div class="menu-category" id="cat-dolci">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-item-img" style="background-image: url('https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=400&h=300&fit=crop')"></div>
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Tiramisu Classico</h3>
+                <span class="menu-price">$14</span>
+              </div>
+              <p>Layers of espresso-soaked ladyfingers, mascarpone cream, and dark cocoa — Nonna's original recipe</p>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-img" style="background-image: url('https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400&h=300&fit=crop')"></div>
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Panna Cotta ai Frutti di Bosco</h3>
+                <span class="menu-price">$13</span>
+              </div>
+              <p>Vanilla bean panna cotta with seasonal wild berry compote and a delicate mint garnish</p>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-img" style="background-image: url('https://images.unsplash.com/photo-1567171466295-4afa63d45416?w=400&h=300&fit=crop')"></div>
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Cannoli Siciliani</h3>
+                <span class="menu-price">$12</span>
+              </div>
+              <p>Crispy pastry shells filled with sweet ricotta, candied orange peel, and dark chocolate chips</p>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-img" style="background-image: url('https://images.unsplash.com/photo-1470124182917-cc6e71b22ecc?w=400&h=300&fit=crop')"></div>
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Affogato al Caffe</h3>
+                <span class="menu-price">$10</span>
+              </div>
+              <p>A scoop of house-made vanilla gelato drowned in a shot of hot espresso with amaretti crumble</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / Chef's Story Section -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images">
+          <div class="about-img-main">
+            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=600&h=750&fit=crop" alt="Chef Marco Bellini in the kitchen" loading="lazy">
+          </div>
+          <div class="about-img-accent">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&h=300&fit=crop" alt="Bella Cucina dining room interior" loading="lazy">
+          </div>
+        </div>
+        <div class="about-content">
+          <p class="section-label">La Nostra Storia</p>
+          <h2 class="section-title">A Family Tradition</h2>
+          <p class="about-lead">When Chef Marco Bellini arrived in Portland in 1995, he carried two things: his grandmother's handwritten recipe book and an unshakable belief that great food brings people together.</p>
+          <p>Born in a small village outside Bologna, Marco spent his childhood watching Nonna Rosa transform simple ingredients into extraordinary meals. He trained at the Culinary Institute of Bologna, apprenticed under Michelin-starred chefs in Florence and Rome, and traveled the Italian countryside learning regional traditions that span centuries.</p>
+          <p>In 1998, Marco and his wife Elena opened Bella Cucina in Portland's Pearl District with a simple mission: to recreate the warmth and generosity of an Italian family table. Every dish on our menu honors the Italian philosophy of <em>cucina povera</em> — humble ingredients elevated through patience, skill, and love.</p>
+          <p>Today, our kitchen sources from over a dozen local Oregon farms, imports olive oil directly from a family estate in Puglia, and makes every pasta by hand, every single day. Because at Bella Cucina, there are no shortcuts — only traditions worth keeping.</p>
+          <div class="about-signature">
+            <span class="signature-name">Chef Marco Bellini</span>
+            <span class="signature-title">Founder &amp; Executive Chef</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reservations Section -->
+  <section class="section reservations-section" id="reservations">
+    <div class="container">
+      <div class="reservations-grid">
+        <div class="reservations-info">
+          <p class="section-label">Prenotazioni</p>
+          <h2 class="section-title">Reserve Your Table</h2>
+          <p>Join us for an evening of authentic Italian cuisine. For parties of 8 or more, please call us directly.</p>
+          <div class="hours-block">
+            <h3>Hours</h3>
+            <div class="hours-row"><span>Monday &ndash; Thursday</span><span>5:00 PM &ndash; 10:00 PM</span></div>
+            <div class="hours-row"><span>Friday &ndash; Saturday</span><span>5:00 PM &ndash; 11:00 PM</span></div>
+            <div class="hours-row"><span>Sunday</span><span>4:00 PM &ndash; 9:00 PM</span></div>
+          </div>
+          <div class="contact-block">
+            <h3>Contact</h3>
+            <p><strong>Phone:</strong> (503) 555-0142</p>
+            <p><strong>Email:</strong> reservations@bellacucina.com</p>
+          </div>
+        </div>
+        <div class="reservations-form-wrap">
+          <form class="reservations-form" id="reservationForm" novalidate>
+            <div class="form-group">
+              <label for="resName">Full Name</label>
+              <input type="text" id="resName" name="name" required placeholder="Your name">
+            </div>
+            <div class="form-group">
+              <label for="resEmail">Email</label>
+              <input type="email" id="resEmail" name="email" required placeholder="your@email.com">
+            </div>
+            <div class="form-group">
+              <label for="resPhone">Phone</label>
+              <input type="tel" id="resPhone" name="phone" placeholder="(503) 555-0000">
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="resDate">Date</label>
+                <input type="date" id="resDate" name="date" required>
+              </div>
+              <div class="form-group">
+                <label for="resTime">Time</label>
+                <select id="resTime" name="time" required>
+                  <option value="">Select time</option>
+                  <option value="17:00">5:00 PM</option>
+                  <option value="17:30">5:30 PM</option>
+                  <option value="18:00">6:00 PM</option>
+                  <option value="18:30">6:30 PM</option>
+                  <option value="19:00">7:00 PM</option>
+                  <option value="19:30">7:30 PM</option>
+                  <option value="20:00">8:00 PM</option>
+                  <option value="20:30">8:30 PM</option>
+                  <option value="21:00">9:00 PM</option>
+                  <option value="21:30">9:30 PM</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="resPartySize">Party Size</label>
+              <select id="resPartySize" name="party_size" required>
+                <option value="">Number of guests</option>
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+                <option value="6">6 Guests</option>
+                <option value="7">7 Guests</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="resRequests">Special Requests</label>
+              <textarea id="resRequests" name="special_requests" rows="3" placeholder="Dietary restrictions, celebrations, seating preferences..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Request Reservation</button>
+            <p class="form-note">We'll confirm your reservation via email within 2 hours.</p>
+          </form>
+          <div class="form-success" id="formSuccess" hidden>
+            <div class="success-icon">&#10003;</div>
+            <h3>Reservation Requested!</h3>
+            <p>Thank you, <span id="confirmName"></span>. We've received your reservation for <span id="confirmDate"></span> at <span id="confirmTime"></span> for <span id="confirmParty"></span>.</p>
+            <p>A confirmation email will be sent to <span id="confirmEmail"></span> shortly.</p>
+            <button class="btn btn-outline" id="newReservation">Make Another Reservation</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Location Section -->
+  <section class="section location-section" id="location">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Dove Siamo</p>
+        <h2 class="section-title">Find Us</h2>
+        <p class="section-desc">Located in the heart of Portland's Pearl District, just steps from Powell's Books and the streetcar line.</p>
+      </div>
+      <div class="location-grid">
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2795.3!2d-122.6835!3d45.5231!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDXCsDMxJzIzLjIiTiAxMjLCsDQxJzAwLjYiVw!5e0!3m2!1sen!2sus!4v1"
+            width="100%"
+            height="450"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Bella Cucina location on Google Maps">
+          </iframe>
+        </div>
+        <div class="location-details">
+          <div class="location-card">
+            <h3>Address</h3>
+            <p>742 NW Everett Street<br>Portland, OR 97209</p>
+          </div>
+          <div class="location-card">
+            <h3>Getting Here</h3>
+            <p><strong>Streetcar:</strong> NS Line, NW 10th &amp; Everett stop</p>
+            <p><strong>Parking:</strong> Valet available Fri &ndash; Sat. Street parking and Pearl District garage nearby.</p>
+          </div>
+          <div class="location-card">
+            <h3>Private Events</h3>
+            <p>Our wine cellar dining room seats up to 24 guests for private events. Contact us at <a href="mailto:events@bellacucina.com">events@bellacucina.com</a>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3 class="footer-logo">Bella Cucina</h3>
+          <p>Authentic Italian cuisine in Portland's Pearl District since 1998.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="#" aria-label="Yelp">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#reservations">Reservations</a></li>
+            <li><a href="#location">Find Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-hours">
+          <h4>Hours</h4>
+          <p>Mon &ndash; Thu: 5 &ndash; 10 PM</p>
+          <p>Fri &ndash; Sat: 5 &ndash; 11 PM</p>
+          <p>Sun: 4 &ndash; 9 PM</p>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p>742 NW Everett Street<br>Portland, OR 97209</p>
+          <p>(503) 555-0142</p>
+          <p><a href="mailto:info@bellacucina.com">info@bellacucina.com</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Bella Cucina. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
